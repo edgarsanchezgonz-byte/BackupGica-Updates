@@ -1,0 +1,10 @@
+{
+  "product": "BackupGica V2",
+  "channel": "stable",
+  "latest_version": "2.0.0",
+  "minimum_supported_version": "2.0.0",
+  "release_status": "baseline",
+  "installer_url": null,
+  "installer_sha256": null,
+  "release_notes": "Versión base registrada. Aún no hay una actualización publicada."
+}
