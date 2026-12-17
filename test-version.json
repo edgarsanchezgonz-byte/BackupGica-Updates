@@ -1,0 +1,10 @@
+{
+  "product": "BackupGica V2",
+  "channel": "stable",
+  "latest_version": "2.0.1",
+  "minimum_supported_version": "2.0.0",
+  "release_status": "published",
+  "installer_url": "https://raw.githubusercontent.com/edgarsanchezgonz-byte/BackupGica-Updates/main/prueba-descarga.txt",
+  "installer_sha256": "67c7ddfbc553d81aa3e338a2678539ae04f6167e1e03f9a0eba9068d295365aa",
+  "release_notes": "Archivo de prueba de descarga y verificación. No es un instalador."
+}
