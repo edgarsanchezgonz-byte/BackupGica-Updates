@@ -1,9 +1,9 @@
 {
   "product": "BackupGica V2",
   "channel": "stable",
-  "latest_version": "2.0.1",
+  "latest_version": "2.0.2",
+  "release_status": "draft",
   "minimum_supported_version": "2.0.0",
-  "release_status": "published",
   "installer_url": "https://github.com/edgarsanchezgonz-byte/BackupGica-Updates/releases/download/v2.0.1-pruebas/Instalador_BackupGica_V2_Pruebas_2.0.1.exe",
   "installer_sha256": "78cb3b90d73f25b824a67e9ad4e55fb19c92e8cc748ba7b1e618d00d0dd38d4d",
   "app_id": "{A4C6D8E0-2B41-4D73-9F52-8E1A6C3D7B90}",
