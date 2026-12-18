@@ -4,9 +4,9 @@
   "latest_version": "2.0.2",
   "release_status": "published",
   "minimum_supported_version": "2.0.0",
-  "installer_url": "https://raw.githubusercontent.com/edgarsanchezgonz-byte/BackupGica-Updates/main/prueba-descarga.txt",
-  "installer_sha256": "67c7ddfbc553d81aa3e338a2678539ae04f6167e1e03f9a0eba9068d295365aa",
+  "installer_url": "https://github.com/edgarsanchezgonz-byte/BackupGica-Updates/releases/download/v2.0.2-pruebas/Instalador_BackupGica_V2_Pruebas_2.0.2.exe",
+  "installer_sha256": "4F834FE7EAEB2086D2108E3098A40164F86CFF0D6DC292A2F303D75FF51803B8",
   "app_id": "{A4C6D8E0-2B41-4D73-9F52-8E1A6C3D7B90}",
   "install_dir": "BackupGica_Pruebas",
-  "release_notes": "Prueba controlada de descarga de archivo de texto. No contiene instalador."
+  "release_notes": "Actualización de prueba 2.0.2 para validar la instalación automática en BackupGica_Pruebas. No corresponde a producción."
 }
