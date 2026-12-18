@@ -3,8 +3,8 @@
   "channel": "stable",
   "app_id": "{A4C6D8E0-2B41-4D73-9F52-8E1A6C3D7B90}",
   "install_dir": "BackupGica_Pruebas",
-  "latest_version": "2.0.3",
+  "latest_version": "2.0.4",
   "release_status": "published",
-  "installer_url": "https://github.com/edgarsanchezgonz-byte/BackupGica-Updates/releases/download/v2.0.3-pruebas/Instalador_BackupGica_V2_Pruebas_2.0.3.exe",
-  "installer_sha256": "bdca46624d77545357b61942d26936270d16efb9ed29ef26e8bf176b38912421"
+  "installer_url": "https://github.com/edgarsanchezgonz-byte/BackupGica-Updates/releases/download/v2.0.4-pruebas/Instalador_BackupGica_V2_Pruebas_2.0.4.exe",
+  "installer_sha256": "c0b68f8654f5c691521a23da33a6782df1352da2b9ee8ad05bfceaad22534532"
 }
