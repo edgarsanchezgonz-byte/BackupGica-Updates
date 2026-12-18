@@ -1,10 +1,12 @@
 {
   "product": "BackupGica V2",
   "channel": "stable",
+  "app_id": "{D3B2B7C1-9C16-4D1D-A8C4-BA6D8D2A7F31}",
+  "install_dir": "BackupGica",
   "latest_version": "2.0.4",
   "minimum_supported_version": "2.0.0",
   "release_status": "published",
   "installer_url": "https://github.com/edgarsanchezgonz-byte/BackupGica-Updates/releases/download/v2.0.4/Instalador_BackupGica_V2_2.0.4.exe",
-  "installer_sha256": "f75deaa9cff48d673f2b3246956ee95545dab7afa5a5a0f2faf57cbd168b124e",
+  "installer_sha256": "c0286ea7066cb94afbc4cb98383d5ee2d9fbc93b2e1e37ae78e57e0f44c6b81d",
   "release_notes": "Lanzamiento estable de BackupGica V2 2.0.4."
 }
